@@ -11,7 +11,7 @@ SRC_URI="https://github.com/centi07/altpkg-gui/releases/download/v${PV}/${P}.tar
 
 LICENSE="MIT"
 SLOT="0"
-KEYWORDS="~amd64 ~arm64"
+KEYWORDS="amd64 arm64"
 IUSE="test"
 RESTRICT="!test? ( test )"
 
@@ -21,7 +21,7 @@ DEPEND="
 "
 RDEPEND="
 	${DEPEND}
-	>=app-portage/altpkg-1.8.0
+	>=app-portage/altpkg-1.9.0
 	app-portage/eix
 	sys-auth/polkit
 "
