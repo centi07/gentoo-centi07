@@ -21,7 +21,7 @@ DEPEND="
 "
 RDEPEND="
 	${DEPEND}
-	>=app-portage/altpkg-1.10.3
+	>=app-portage/altpkg-1.10.6
 	app-portage/eix
 	sys-auth/polkit
 "
