@@ -7,6 +7,7 @@ A personal Gentoo overlay.
 | `app-portage/altpkg` | [altpkg](https://github.com/centi07/altpkg), one set of package manager commands for Gentoo, Debian/Ubuntu and Arch |
 | `net-im/equibop` | [Equibop](https://github.com/Equicord/Equibop), a Discord desktop app with Equicord, built from source |
 | `net-im/equibop-bin` | Equibop, prebuilt release |
+| `net-p2p/qbittorrent-enhanced` | [qBittorrent Enhanced Edition](https://github.com/c0re100/qBittorrent-Enhanced-Edition), an unofficial enhanced version of the qBittorrent BitTorrent client |
 
 ## Adding the overlay
 
