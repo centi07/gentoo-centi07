@@ -21,7 +21,7 @@ DEPEND="
 "
 RDEPEND="
 	${DEPEND}
-	>=app-portage/altpkg-1.6.0
+	>=app-portage/altpkg-1.7.0
 	app-portage/eix
 "
 BDEPEND="dev-qt/qttools:6[linguist]"
