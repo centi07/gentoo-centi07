@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE pkgmetadata SYSTEM "https://www.gentoo.org/dtd/metadata.dtd">
+<pkgmetadata>
+	<maintainer type="person">
+		<email>centi07@centi07.pl</email>
+		<name>Filip</name>
+	</maintainer>
+	<use>
+		<flag name="webui">Enable the Web UI for remote control</flag>
+	</use>
+	<upstream>
+		<remote-id type="github">c0re100/qBittorrent-Enhanced-Edition</remote-id>
+		<bugs-to>https://github.com/c0re100/qBittorrent-Enhanced-Edition/issues</bugs-to>
+	</upstream>
+</pkgmetadata>
