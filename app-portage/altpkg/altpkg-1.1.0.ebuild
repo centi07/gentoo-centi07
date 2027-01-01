@@ -26,6 +26,7 @@ src_install() {
 
 pkg_postinst() {
 	optfeature "fast search, info and list" app-portage/eix
-	optfeature "files, owner and depends" app-portage/gentoolkit
+	optfeature "files, owner, depends and clean" app-portage/gentoolkit
+	optfeature "cleaning old kernels (clean -k)" app-admin/eclean-kernel
 	optfeature "overlay management" app-eselect/eselect-repository
 }
