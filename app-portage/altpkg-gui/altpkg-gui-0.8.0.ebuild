@@ -21,7 +21,8 @@ DEPEND="
 "
 RDEPEND="
 	${DEPEND}
-	>=app-portage/altpkg-1.7.0
+	>=app-portage/altpkg-1.8.0
 	app-portage/eix
+	sys-auth/polkit
 "
 BDEPEND="dev-qt/qttools:6[linguist]"
