@@ -13,7 +13,7 @@ S="${WORKDIR}/qBittorrent-Enhanced-Edition-release-${PV}"
 # MIT: bundled Lua and LuaBridge
 LICENSE="GPL-2+-with-openssl-exception GPL-3+-with-openssl-exception MIT"
 SLOT="0"
-KEYWORDS="~amd64 ~arm64 ~x86"
+KEYWORDS="amd64 ~arm64 ~x86"
 IUSE="+dbus +gui test webui"
 RESTRICT="!test? ( test )"
 REQUIRED_USE="
