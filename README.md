@@ -5,6 +5,7 @@ A personal Gentoo overlay.
 | Package | Description |
 |---|---|
 | `app-portage/altpkg` | [altpkg](https://github.com/centi07/altpkg), one set of package manager commands for Gentoo, Debian/Ubuntu and Arch |
+| `app-portage/altpkg-gui` | [altpkg-gui](https://github.com/centi07/altpkg-gui), a graphical package browser and installer based on altpkg |
 | `dev-lang/bun-bin` | [Bun](https://github.com/oven-sh/bun), a JavaScript runtime, prebuilt release; needed to build `net-im/equibop` |
 | `net-im/equibop` | [Equibop](https://github.com/Equicord/Equibop), a Discord desktop app with Equicord, built from source |
 | `net-im/equibop-bin` | Equibop, prebuilt release |
