@@ -16,12 +16,12 @@ IUSE="test"
 RESTRICT="!test? ( test )"
 
 DEPEND="
-	>=dev-qt/qtbase-6.6:6[gui,widgets]
+	>=dev-qt/qtbase-6.6:6[dbus,gui,network,widgets]
 	>=x11-libs/qtermwidget-2:=
 "
 RDEPEND="
 	${DEPEND}
-	>=app-portage/altpkg-1.10.6
+	>=app-portage/altpkg-1.10.7
 	app-portage/eix
 	sys-auth/polkit
 "
