@@ -44,17 +44,9 @@ sudo emerge --ask app-portage/altpkg
 
 `net-im/equibop` and `net-im/equibop-bin` cannot be installed together.
 
-`net-im/equibop-bin` is marked as testing. On a stable system, accept it first:
-
-```sh
-sudo mkdir -p /etc/portage/package.accept_keywords
-echo 'net-im/equibop-bin' | sudo tee /etc/portage/package.accept_keywords/equibop-bin
-sudo emerge --ask net-im/equibop-bin
-```
-
 `net-im/equibop` needs `dev-lang/bun-bin` from the
 [GURU](https://wiki.gentoo.org/wiki/Project:GURU) overlay. On a stable system,
-accept that package's testing keyword as well:
+accept that package's testing keyword first:
 
 ```sh
 sudo eselect repository enable guru
