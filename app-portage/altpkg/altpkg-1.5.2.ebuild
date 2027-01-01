@@ -11,7 +11,7 @@ SRC_URI="https://github.com/centi07/altpkg/releases/download/v${PV}/${P}.tar.gz"
 
 LICENSE="MIT"
 SLOT="0"
-KEYWORDS="~amd64 ~arm64"
+KEYWORDS="amd64 arm64"
 
 RDEPEND="sys-apps/portage"
 
